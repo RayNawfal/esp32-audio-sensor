@@ -20,3 +20,7 @@ A motion-activated audio player built on the ESP32. When the sensor detects move
 | Resistors | 150 Ω (0.25 W) and 220 Ω | For the Green/Blue and Red status LED |
 | Capacitor | 100 µF electrolytic | Across the radar’s 5 V and GND |
 | Capacitor | 470–1000 µF electrolytic | |
+
+## Wiring diagram
+
+![ESP32 wiring diagram](src/esp32_radar_audio_wiring_v2.svg)
