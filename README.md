@@ -24,3 +24,25 @@ A motion-activated audio player built on the ESP32. When the sensor detects move
 ## Wiring diagram
 
 ![ESP32 wiring diagram](src/esp32_radar_audio_wiring_v2.svg)
+
+## WiFi setup
+
+Setup network (used only to connect the board to your WiFi):
+
+- Network: `Speaker-Setup`
+- Password: `speaker123`
+
+1. Power on the ESP32 and join the setup network.
+2. Open http://192.168.4.1 if the setup page doesn't appear.
+3. Choose **Configure WiFi**, pick your 2.4 GHz network and enter its password.
+4. Reconnect to your home WiFi.
+
+The setup network closes after 3 minutes. Restart the board to reopen it.
+
+## Web control
+
+Open http://speaker.local to change the volume, play the next file, pause, resume or stop.
+
+## Build (PlatformIO)
+
+`platformio.ini` needs the `ld2410`, `ESP32-audioI2S` and `WiFiManager` libraries, plus `board_build.partitions = huge_app.csv`.

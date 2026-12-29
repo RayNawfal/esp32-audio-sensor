@@ -18,7 +18,7 @@
 #include <WiFiManager.h>
 
 // ---- WiFi: entered from your phone, not typed here ----
-const char* SETUP_AP = "Setup hint:speakerFirst3digits";   // temporary network for setup
+const char* SETUP_AP = "Speaker-setup";   // temporary network for setup
 const char* SETUP_PASS = "speaker123";    // at least 8 characters
 const char* HOSTNAME = "speaker";         // gives http://speaker.local
 
@@ -223,6 +223,7 @@ void setupWeb() {
   wm.setConnectTimeout(20);
   wm.setSaveConnectTimeout(20);
   wm.setConfigPortalTimeout(180);         // setup network closes after 3 minutes
+  wm.resetSettings();   // TEMPORARY: delete after WiFi setup, then upload again
   wm.autoConnect(SETUP_AP, SETUP_PASS);   // saved network, else opens setup
   WiFi.setSleep(false);                   // faster page response
 
