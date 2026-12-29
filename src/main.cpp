@@ -223,7 +223,7 @@ void setupWeb() {
   wm.setConnectTimeout(20);
   wm.setSaveConnectTimeout(20);
   wm.setConfigPortalTimeout(180);         // setup network closes after 3 minutes
-  wm.resetSettings();   // TEMPORARY: delete after WiFi setup, then upload again
+  // wm.resetSettings();   // TEMPORARY: delete after WiFi setup, then upload again
   wm.autoConnect(SETUP_AP, SETUP_PASS);   // saved network, else opens setup
   WiFi.setSleep(false);                   // faster page response
 
